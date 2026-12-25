@@ -1,0 +1,13 @@
+name: Manhunt
+version: '1.0.0'
+main: me.manhunt.ManhuntPlugin
+api-version: '26.3'
+commands:
+  맨헌트:
+    description: 맨헌트 관리 명령어
+    usage: /맨헌트 <시작|중단|러너구역|헌터구역>
+    aliases: [manhunt]
+    permission: manhunt.admin
+permissions:
+  manhunt.admin:
+    default: op

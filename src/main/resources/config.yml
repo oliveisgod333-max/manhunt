@@ -1,0 +1,12 @@
+# 러너 1명당 헌터 수 (4.5 = 대략 4:1 ~ 5:1)
+hunters-per-runner: 4.5
+# 게임 시작 시 헌터 대기 시간(초)
+hunter-wait-seconds: 150
+# 헌터 부활 대기 시간(초)
+hunter-respawn-seconds: 30
+# 추격 나침반 쿨타임(초)
+compass-cooldown-seconds: 100
+# 구역 반경(칸)
+zone-radius: 5
+# 시작(또는 중간 참가) 시 기존 인벤토리 비우기
+clear-inventory: true
